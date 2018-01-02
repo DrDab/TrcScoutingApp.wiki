@@ -5,3 +5,5 @@ TRC Scouting App is a free, modular and customizable app intended for scouting F
 The app comes mostly cooked, but the conditions recorded will need to be changed by the mentor/user to fit their match scouting requirements. (i.e. points scored, conditions satisfied)
 
 In the Android app, these requirements can be changed in the ConstraintLayout for SetCompetitionName.java. The CSV parser for these requirements can be modified in DataStore.java.
+
+In the Desktop app, these requirements can be changed in the OpenInputWindow() method of the MainRunner.java class. The CSV parser is at the end of the method.
