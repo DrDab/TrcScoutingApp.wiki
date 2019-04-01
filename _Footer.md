@@ -1,1 +1,1 @@
-TRC Scouting App is a Copyright of the Titan Robotics Club. (C) TRC 2017
+TRC Scouting App is a Copyright of the Titan Robotics Club. (C) TRC 2017-2019
